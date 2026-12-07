@@ -1,0 +1,13 @@
+session.json
+.env
+.env.*
+!.env.example
+state/
+data/
+vendor/
+__pycache__/
+*.pyc
+*.log
+*.pcap
+*.pcapng
+*.zip

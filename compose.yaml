@@ -1,0 +1,20 @@
+services:
+  rtsp:
+    image: bluenviron/mediamtx:1.12.3
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8560:8554"
+    volumes:
+      - ./mediamtx.yml:/mediamtx.yml:ro
+
+  camera:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      - rtsp
+    volumes:
+      - ./session.json:/config/session.json:ro
+      - camera-state:/state
+
+volumes:
+  camera-state:

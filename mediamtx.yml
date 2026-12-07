@@ -1,0 +1,10 @@
+logLevel: info
+rtsp: true
+rtspTransports: [tcp]
+rtmp: false
+hls: false
+webrtc: false
+srt: false
+paths:
+  camera:
+    source: publisher

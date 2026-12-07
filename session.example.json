@@ -1,0 +1,19 @@
+{
+  "websocket_url": "wss://REPLACE_WITH_MEDIA_HOST:PORT/",
+  "output_url": "rtsp://rtsp:8554/camera",
+  "fps": 15,
+  "request": {
+    "type": 2,
+    "token": "PASTE_CURRENT_TOKEN",
+    "uid": 0,
+    "deviceId": "REPLACE_WITH_CLIENT_ID",
+    "unifiedId": "REPLACE_WITH_UNIFIED_ID",
+    "shareUnifiedId": "REPLACE_WITH_SHARE_UNIFIED_ID",
+    "productKey": "REPLACE_WITH_PRODUCT_KEY",
+    "channelNo": 0,
+    "channelName": "720p",
+    "ipcamId": "REPLACE_WITH_CAMERA_ID",
+    "version": "14.0",
+    "flowInfo": "REPLACE_WITH_FLOW_INFO"
+  }
+}
